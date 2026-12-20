@@ -1,0 +1,118 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Set up Husets Servicebog",
+        "description": "Choose optional starter templates. You can add, edit, or delete maintenance tasks anytime in options.",
+        "data": {
+          "presets": "Starter templates",
+          "soon_threshold_pct": "Warning threshold (% remaining)"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Husets Servicebog is already configured.",
+      "single_instance_allowed": "Only a single instance of Husets Servicebog is allowed."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Husets Servicebog — Options",
+        "menu_options": {
+          "add_task": "Add maintenance task",
+          "edit_task": "Edit task",
+          "delete_task": "Delete task",
+          "settings": "Global settings"
+        }
+      },
+      "add_task": {
+        "title": "Add maintenance task",
+        "description": "Select tracking type (calendar days, runtime hours, or cycles) and target interval. Runtime hours and cycles require a source entity.",
+        "data": {
+          "name": "Task name",
+          "category": "Category",
+          "metric_type": "Tracking type",
+          "target": "Interval / target (days, hours, or cycles)",
+          "source_entity": "Source entity (required for runtime hours and cycles)",
+          "soon_threshold_pct": "Custom warning threshold (%) — optional",
+          "note": "Description / checklist — optional"
+        }
+      },
+      "edit_task": {
+        "title": "Choose task to edit",
+        "data": {
+          "selected_task": "Task"
+        }
+      },
+      "edit_task_form": {
+        "title": "Edit maintenance task",
+        "data": {
+          "name": "Task name",
+          "category": "Category",
+          "metric_type": "Tracking type",
+          "target": "Interval / target (days, hours, or cycles)",
+          "source_entity": "Source entity (required for runtime hours and cycles)",
+          "soon_threshold_pct": "Custom warning threshold (%) — optional",
+          "note": "Description / checklist — optional"
+        }
+      },
+      "delete_task": {
+        "title": "Delete maintenance task",
+        "data": {
+          "selected_task": "Task to delete"
+        }
+      },
+      "settings": {
+        "title": "Global settings",
+        "data": {
+          "soon_threshold_pct": "Default warning threshold (% remaining)"
+        }
+      }
+    },
+    "error": {
+      "empty_name": "Please enter a task name.",
+      "invalid_target": "Interval/target must be greater than 0.",
+      "source_entity_required": "Please select a source entity for runtime hours or cycles."
+    },
+    "abort": {
+      "no_tasks": "There are no tasks to edit or delete.",
+      "task_not_found": "The selected task was not found."
+    }
+  },
+  "selector": {
+    "metric_type": {
+      "options": {
+        "days": "Calendar days",
+        "runtime_hours": "Runtime hours",
+        "cycles": "Cycles"
+      }
+    },
+    "category": {
+      "options": {
+        "ventilation": "Ventilation",
+        "heating": "Heating & heat pump",
+        "cleaning": "Cleaning",
+        "safety": "Safety",
+        "water": "Water & pool",
+        "vehicle": "Vehicle & equipment",
+        "other": "Other"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "forfaldne": {
+        "name": "Due tasks"
+      },
+      "naeste_opgave": {
+        "name": "Next task"
+      }
+    },
+    "binary_sensor": {
+      "service_paakraevet": {
+        "name": "Service required"
+      }
+    }
+  }
+}

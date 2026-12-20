@@ -1,0 +1,41 @@
+complete_task:
+  name: Markér opgave som udført
+  description: Nulstiller tælleren for en vedligeholdelsesopgave og gemmer udførelsen i historikken.
+  fields:
+    task_id:
+      name: Opgave-ID
+      description: ID på den opgave, der skal markeres som udført (fx ventilationsfilter).
+      required: true
+      example: ventilationsfilter
+      selector:
+        text:
+    note:
+      name: Note
+      description: Valgfri note om udførelsen (fx filtertype eller bemærkning).
+      required: false
+      example: Skiftet til nyt G4/F7-filtersæt
+      selector:
+        text:
+
+snooze_task:
+  name: Udskyd opgave (snooze)
+  description: Udskyder en vedligeholdelsesopgave i et valgt antal dage.
+  fields:
+    task_id:
+      name: Opgave-ID
+      description: ID på den opgave, der skal udskydes.
+      required: true
+      example: roegalarm_test
+      selector:
+        text:
+    days:
+      name: Antal dage
+      description: Hvor mange dage opgaven skal udskydes.
+      required: true
+      default: 7
+      example: 7
+      selector:
+        number:
+          min: 1
+          max: 365
+          unit_of_measurement: dage

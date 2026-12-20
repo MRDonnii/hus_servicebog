@@ -1,0 +1,118 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Opsæt Husets Servicebog",
+        "description": "Vælg eventuelle start-skabeloner. Du kan altid tilføje, redigere eller slette opgaver senere under indstillinger.",
+        "data": {
+          "presets": "Start-skabeloner",
+          "soon_threshold_pct": "Advarsel ved rest-procent (%)"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Husets Servicebog er allerede konfigureret.",
+      "single_instance_allowed": "Husets Servicebog kan kun opsættes én gang."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Husets Servicebog — Indstillinger",
+        "menu_options": {
+          "add_task": "Tilføj vedligeholdelsesopgave",
+          "edit_task": "Redigér opgave",
+          "delete_task": "Slet opgave",
+          "settings": "Globale indstillinger"
+        }
+      },
+      "add_task": {
+        "title": "Tilføj vedligeholdelsesopgave",
+        "description": "Vælg måletype (kalenderdage, driftstimer eller cyklusser) og interval. For driftstimer og cyklusser skal du vælge en kilde-entitet.",
+        "data": {
+          "name": "Opgavenavn",
+          "category": "Kategori",
+          "metric_type": "Måletype",
+          "target": "Interval / mål (dage, timer eller cyklusser)",
+          "source_entity": "Kilde-entitet (påkrævet ved driftstimer og cyklusser)",
+          "soon_threshold_pct": "Egen advarselsgrænse (%) — valgfri",
+          "note": "Beskrivelse / tjekliste — valgfri"
+        }
+      },
+      "edit_task": {
+        "title": "Vælg opgave at redigere",
+        "data": {
+          "selected_task": "Opgave"
+        }
+      },
+      "edit_task_form": {
+        "title": "Redigér vedligeholdelsesopgave",
+        "data": {
+          "name": "Opgavenavn",
+          "category": "Kategori",
+          "metric_type": "Måletype",
+          "target": "Interval / mål (dage, timer eller cyklusser)",
+          "source_entity": "Kilde-entitet (påkrævet ved driftstimer og cyklusser)",
+          "soon_threshold_pct": "Egen advarselsgrænse (%) — valgfri",
+          "note": "Beskrivelse / tjekliste — valgfri"
+        }
+      },
+      "delete_task": {
+        "title": "Slet vedligeholdelsesopgave",
+        "data": {
+          "selected_task": "Opgave der skal slettes"
+        }
+      },
+      "settings": {
+        "title": "Globale indstillinger",
+        "data": {
+          "soon_threshold_pct": "Standard advarsel ved rest-procent (%)"
+        }
+      }
+    },
+    "error": {
+      "empty_name": "Indtast et opgavenavn.",
+      "invalid_target": "Interval/mål skal være større end 0.",
+      "source_entity_required": "Vælg en kilde-entitet for driftstimer eller cyklusser."
+    },
+    "abort": {
+      "no_tasks": "Der er ingen opgaver at redigere eller slette.",
+      "task_not_found": "Den valgte opgave blev ikke fundet."
+    }
+  },
+  "selector": {
+    "metric_type": {
+      "options": {
+        "days": "Kalenderdage",
+        "runtime_hours": "Driftstimer",
+        "cycles": "Cyklusser"
+      }
+    },
+    "category": {
+      "options": {
+        "ventilation": "Ventilation",
+        "heating": "Varme & varmepumpe",
+        "cleaning": "Rengøring",
+        "safety": "Sikkerhed",
+        "water": "Vand & pool",
+        "vehicle": "Bil & udstyr",
+        "other": "Øvrigt"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "forfaldne": {
+        "name": "Forfaldne opgaver"
+      },
+      "naeste_opgave": {
+        "name": "Næste opgave"
+      }
+    },
+    "binary_sensor": {
+      "service_paakraevet": {
+        "name": "Service påkrævet"
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "domain": "hus_servicebog",
+  "name": "Husets Servicebog",
+  "codeowners": [
+    "@MRDonnii"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/MRDonnii/hus_servicebog",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/MRDonnii/hus_servicebog/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "0.1.0b1"
+}
