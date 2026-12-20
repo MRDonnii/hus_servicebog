@@ -1,8 +1,33 @@
+![Husets Servicebog logo](assets/logo.png)
+
+[![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg?style=for-the-badge)](https://hacs.xyz/)
+[![CI](https://img.shields.io/github/actions/workflow/status/MRDonnii/hus_servicebog/ci.yml?branch=main&style=for-the-badge&label=CI)](https://github.com/MRDonnii/hus_servicebog/actions/workflows/ci.yml)
+[![GitHub Release](https://img.shields.io/github/v/release/MRDonnii/hus_servicebog?include_prereleases&style=for-the-badge)](https://github.com/MRDonnii/hus_servicebog/releases)
+[![Home Assistant](https://img.shields.io/badge/Home%20Assistant-Integration-18BCF2.svg?style=for-the-badge&logo=home-assistant&logoColor=white)](https://www.home-assistant.io/)
+
 # Husets Servicebog
 
-![Husets Servicebog](assets/hus-servicebog-banner.svg)
+**Husets Servicebog** er en driftstids-, cyklus- og kalenderbaseret vedligeholdelses-integration (HACS) til Home Assistant, der holder automatisk styr på filtre, eftersyn og serviceintervaller i hele hjemmet.
 
-**Husets Servicebog** er en driftstids-, cyklus- og kalenderbaseret vedligeholdelses-integration til Home Assistant. Den holder automatisk styr på filtre, serviceintervaller og eftersyn i hele hjemmet — fx ventilationsanlæg (HRV), varmepumpefiltre, robotstøvsuger-børster/poser, pool-sandfilter, røgalarm-test, kalkfilter samt bil-service og dækskift.
+---
+
+## Hvad gør den & hvad bruges den til?
+
+Hvornår blev ventilationsfilteret sidst skiftet? Hvor mange timer har varmepumpen kørt siden sidste rens? Og hvornår blev røgalarmerne sidst testet? Med Husets Servicebog glemmer du det aldrig igen.
+
+- **Tæller rigtigt brug — ikke kun kalenderdage:** Kombinér kalenderintervaller med faktiske **driftstimer** (fx ventilation, varmepumpe, poolpumpe) og **cyklusser** (fx antal robotstøvsugninger eller vaske).
+- **Én samlet logbog over huset:** Markér opgaver som udført med ét klik, tilføj korte noter og gem fuld historik på tværs af genstart.
+- **Klar fra dag ét:** Indeholder start-skabeloner til de mest almindelige opgaver og lader dig tilføje dine egne direkte i UI uden YAML.
+- **Hvem er den til?** Husejere der vil passe godt på husets teknik og forlænge levetiden på filtre, maskiner og installationer.
+
+## Tilhørende dashboard-kort
+
+Integrationen har sit eget skræddersyede Lovelace-kort i kortpakken **[MRDonnii/ha-smart-home-cards](https://github.com/MRDonnii/ha-smart-home-cards)** (installeres nemt via HACS):
+
+- **Dedikeret kort:** `custom:ha-hus-servicebog-card` — viser live-status, nøgletal og hurtige betjeningsknapper i et gennemført, mobilvenligt design.
+- **Samlet hus-overblik (`custom:ha-hus-helbred-card`):** Indgår også som en del af det samlede sundheds- og driftsoverblik i `ha-smart-home-cards`, så du kan se husets tilstand på ét kort.
+
+---
 
 ## Funktioner
 
